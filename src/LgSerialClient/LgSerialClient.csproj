@@ -1,0 +1,30 @@
+<!-- Copyright © 2026 Neil Colvin.
+     Licensed under the MIT License. See LICENSE file in the project root for full license information. -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net472</TargetFrameworks>
+    <AssemblyName>LgSerial.Client</AssemblyName>
+    <RootNamespace>LgSerial.Client</RootNamespace>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <Description>Independent LG TV RS-232 command and response protocol library.</Description>
+    <PackageId>LgSerialClient</PackageId>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageProjectUrl>https://github.com/oznetmaster/LgSerialClient</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/oznetmaster/LgSerialClient</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>lg;television;serial;rs232</PackageTags>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+    <EmbedUntrackedSources>true</EmbedUntrackedSources>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageReleaseNotes>https://github.com/oznetmaster/LgSerialClient/releases/tag/v$(Version)</PackageReleaseNotes>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <WarningsAsErrors>$(WarningsAsErrors);CS1570;CS1572;CS1573;CS1574;CS1584;CS1591;CS1658;CS1734;CS1710;CS1711;CS1712</WarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <None Include="../../LICENSE" Pack="true" PackagePath="/" />
+    <None Include="../../ATTRIBUTIONS.md" Pack="true" PackagePath="/" />
+    <None Include="../../THIRD-PARTY-NOTICES.txt" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
