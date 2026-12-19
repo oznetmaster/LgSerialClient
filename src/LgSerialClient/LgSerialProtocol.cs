@@ -43,16 +43,19 @@ public readonly struct LgResponse
 		}
 
 	/// <summary>Gets the command identified by the acknowledgement.</summary>
+	/// <value>The acknowledged command.</value>
 	public LgCommand Command
 		{
 		get;
 		}
 	/// <summary>Gets whether the television returned an OK acknowledgement.</summary>
+	/// <value>True when accepted, false for a negative acknowledgement.</value>
 	public bool Accepted
 		{
 		get;
 		}
 	/// <summary>Gets the acknowledgement's raw value byte.</summary>
+	/// <value>The hexadecimal data value decoded as a byte.</value>
 	public byte Value
 		{
 		get;
@@ -77,6 +80,7 @@ public sealed class LgSerialProtocol
 		}
 
 	/// <summary>Gets the configured television Set ID.</summary>
+	/// <value>A Set ID between 1 and 99, inclusive.</value>
 	public int SetId
 		{
 		get;
